@@ -2,7 +2,6 @@
 
 webG v1 was put together quickly to serve a specific purpose.
 The need for visualisation and tagging tools in the graph-data/ML community has skyrocketed. 
-The need for a tool to visualize and tag elements in a web page has increased.
 webG needs to support a bunch of new features in order to be that tool.
 Unfortunately version 1 was not written with extensibility in mind.
 These growing needs necessitate a complete revamp of webG.
